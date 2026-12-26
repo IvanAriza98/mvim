@@ -1,0 +1,37 @@
+
+services:
+  ubuntu-1:
+    build: .
+    container_name: remote-ubuntu-1
+    hostname: ubuntu-1
+    ports:
+      - "127.0.0.1:2222:22"
+    volumes:
+      - ubuntu-1-home:/home/developer
+    restart: unless-stopped
+
+  ubuntu-2:
+    build: .
+    container_name: remote-ubuntu-2
+    hostname: ubuntu-2
+    ports:
+      - "127.0.0.1:2223:22"
+    volumes:
+      - ubuntu-2-home:/home/developer
+    restart: unless-stopped
+
+  ubuntu-3:
+    build: .
+    container_name: remote-ubuntu-3
+    hostname: ubuntu-3
+    ports:
+      - "127.0.0.1:2224:22"
+    volumes:
+      - ubuntu-3-home:/home/developer
+    restart: unless-stopped
+
+volumes:
+  ubuntu-1-home:
+  ubuntu-2-home:
+  ubuntu-3-home:
+

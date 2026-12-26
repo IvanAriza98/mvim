@@ -132,7 +132,7 @@ local function diagnostics(ctx)
     for severity, item in pairs(symbols) do
         local count = counts[severity] or 0
 
-        if count > 0 then
+        if count >= 0 then
             table.insert(
                 parts,
                 "%#" .. item.group .. "#"

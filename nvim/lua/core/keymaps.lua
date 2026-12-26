@@ -18,7 +18,7 @@ end, {
 -- Save
 vim.keymap.set("n", "s", "<cmd>write<CR>")
 -- Close current buffer
-vim.keymap.set("n", "qq", "<cmd>bd<CR>")
+vim.keymap.set("n", "qq", "<cmd>bd!<CR>")
 -- Quit
 vim.keymap.set("n", "qa", "<cmd>qa<CR>")
 

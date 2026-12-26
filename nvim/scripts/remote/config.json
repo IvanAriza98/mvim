@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "connections": [
+        {
+            "id": "rack",
+            "name":"Rack",
+            "type":"ssh",
+            "host":"172.28.1.1",
+            "user":"engineering",
+            "port":22
+        },
+        {
+            "id": "develop",
+            "name":"Develop",
+            "type":"ssh",
+            "host":"10.124.11.112",
+            "user":"iariza",
+            "port":22
+        },
+        {
+            "id": "remote-ubuntu1",
+            "name":"remote-ubuntu1",
+            "type":"ssh",
+            "host":"127.0.0.1",
+            "user":"developer",
+            "port":2222,
+            "identity_file":"~/.ssh/id_ed25519",
+            "remote_path":""
+        }
+    ]
+}
